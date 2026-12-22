@@ -29,27 +29,60 @@ Turning ideas into working projects, one line of code at a time.
 
 ## 🎒 Tech Stack
 
-**⚔️ Languages**
-
-<img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,js,php,dart,html,css,r&theme=dark" alt="Programming languages" />
-
-**🛡️ Frameworks**
-
-<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,dotnet,tensorflow,sklearn&theme=dark" alt="Frameworks" />
-
-**💎 Databases**
-
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite&theme=dark" alt="Databases" />
-
-**🧰 Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,firebase,vscode,postman,figma&theme=dark" alt="Tools" />
-
-**🧠 Machine Learning & AI**
-
-**🌐 Networking & Systems**
-
-<img src="https://skillicons.dev/icons?i=linux,debian&theme=dark" alt="Linux, Debian" />
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>⚔️ Languages</h3>
+<img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,js,php,dart,html,css,r&theme=dark&perline=6" alt="Python, Java, C, C++, C#, JavaScript, PHP, Dart, HTML, CSS, R" />
+<br/><br/>
+<img src="https://img.shields.io/badge/SQL-7E22CE?style=for-the-badge" alt="SQL" />
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🛡️ Frameworks</h3>
+<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,dotnet,tensorflow,sklearn&theme=dark&perline=6" alt="Flutter, React, Node.js, Express, .NET, TensorFlow, Scikit-learn" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>💎 Databases</h3>
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite&theme=dark&perline=6" alt="Firebase, MongoDB, MySQL, SQLite" />
+<br/><br/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🧰 Tools</h3>
+<img src="https://skillicons.dev/icons?i=git,github,firebase,vscode,postman,figma&theme=dark&perline=6" alt="Git, GitHub, Firebase, VS Code, Postman, Figma" />
+<br/><br/>
+<img src="https://img.shields.io/badge/AppSheet-4285F4?style=for-the-badge" alt="AppSheet" />
+<img src="https://img.shields.io/badge/REST%20APIs-DB2777?style=for-the-badge" alt="REST APIs" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🧠 Machine Learning & AI</h3>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark&perline=6" alt="TensorFlow and Scikit-learn" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="jupyter" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/numpy/numpy-original.svg" width="48" height="48" alt="numpy" />
+<br/><br/>
+<img src="https://img.shields.io/badge/🧠%20CNN-7E22CE?style=for-the-badge" alt="🧠 CNN" />
+<img src="https://img.shields.io/badge/🚀%20XGBoost-7E22CE?style=for-the-badge" alt="🚀 XGBoost" />
+<img src="https://img.shields.io/badge/📍%20KNN-7E22CE?style=for-the-badge" alt="📍 KNN" />
+<img src="https://img.shields.io/badge/⛏️%20Data%20Mining-7E22CE?style=for-the-badge" alt="⛏️ Data Mining" />
+<img src="https://img.shields.io/badge/🖼️%20Image%20Classification-7E22CE?style=for-the-badge" alt="🖼️ Image Classification" />
+<img src="https://img.shields.io/badge/🧹%20Data%20Preprocessing-7E22CE?style=for-the-badge" alt="🧹 Data Preprocessing" />
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🌐 Networking & Systems</h3>
+<img src="https://skillicons.dev/icons?i=linux,debian&theme=dark&perline=6" alt="Linux and Debian" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Cisco%20Routing%20%26%20Switching-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Routing & Switching" />
+<img src="https://img.shields.io/badge/TCP%2FIP-DB2777?style=for-the-badge" alt="TCP/IP" />
+<img src="https://img.shields.io/badge/VLAN-DB2777?style=for-the-badge" alt="VLAN" />
+<img src="https://img.shields.io/badge/Troubleshooting-DB2777?style=for-the-badge" alt="Troubleshooting" />
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Activity
 
