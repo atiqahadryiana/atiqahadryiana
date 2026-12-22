@@ -57,10 +57,7 @@ Turning ideas into working projects, one line of code at a time.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=atiqahadryiana&show_icons=true&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3&icon_color=F472B6" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atiqahadryiana&layout=compact&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3" height="165" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=atiqahadryiana&hide_border=true&background=1E1033&ring=E879F9&fire=F472B6&currStreakLabel=E9A8FF&sideLabels=FCE7F3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C084FC" width="80%" alt="Contribution streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=atiqahadryiana&show_icons=true&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3&icon_color=F472B6" width="35%" alt="GitHub stats" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atiqahadryiana&layout=compact&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3" width="26%" alt="Top languages" /><img src="https://streak-stats.demolab.com?user=atiqahadryiana&hide_border=true&background=1E1033&ring=E879F9&fire=F472B6&currStreakLabel=E9A8FF&sideLabels=FCE7F3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C084FC" width="37%" alt="Contribution streak" />
 
 </div>
 
@@ -69,9 +66,6 @@ Turning ideas into working projects, one line of code at a time.
 - [Contribution graph and activity overview on GitHub](https://github.com/atiqahadryiana?tab=overview)
 - [Public pull requests by atiqahadryiana](https://github.com/pulls?q=is%3Apr+author%3Aatiqahadryiana+is%3Apublic)
 
-<!-- Contribution snake placeholder:
-     Generate snake-light.svg and snake-dark.svg (for example with Platane/snk) into profile/dist/cards/,
-     then swap the contribution link above for a <picture> element pointing at those two files. -->
 
 ## 📡 Multiplayer
 
