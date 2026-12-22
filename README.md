@@ -12,6 +12,7 @@ Turning ideas into working projects, one line of code at a time.
 <img src="https://img.shields.io/badge/GUILD-UTHM-7E22CE?style=for-the-badge" alt="University: UTHM" />
 <img src="https://img.shields.io/badge/CLASS-SOFTWARE%20DEV-DB2777?style=for-the-badge" alt="Focus: Software Development" />
 <img src="https://img.shields.io/badge/STATUS-LEVELLING%20UP-C084FC?style=for-the-badge" alt="Status: Always learning" />
+<img src="https://komarev.com/ghpvc/?username=atiqahadryiana&amp;style=flat-square&amp;color=9A0B10&amp;label=Profile+views" alt="Profile views"></p>
 
 </div>
 
