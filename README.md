@@ -61,12 +61,6 @@ Turning ideas into working projects, one line of code at a time.
 
 </div>
 
-**Contribution activity**
-
-- [Contribution graph and activity overview on GitHub](https://github.com/atiqahadryiana?tab=overview)
-- [Public pull requests by atiqahadryiana](https://github.com/pulls?q=is%3Apr+author%3Aatiqahadryiana+is%3Apublic)
-
-
 ## 📡 Multiplayer
 
 <div align="center">
