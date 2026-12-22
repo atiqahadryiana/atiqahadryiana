@@ -33,35 +33,23 @@ Turning ideas into working projects, one line of code at a time.
 
 <img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,js,php,dart,html,css,r&theme=dark" alt="Programming languages" />
 
-Python, Java, C, C++, C#, JavaScript, PHP, Dart, HTML, CSS, SQL, R
-
 **🛡️ Frameworks**
 
 <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,dotnet,tensorflow,sklearn&theme=dark" alt="Frameworks" />
-
-Flutter, React.js, Node.js, Express.js, ASP.NET Core MVC, TensorFlow, Scikit-learn
 
 **💎 Databases**
 
 <img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,sqlite&theme=dark" alt="Databases" />
 
-Firebase Firestore, MongoDB Atlas, MySQL, SQL Server, SQLite
-
 **🧰 Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,firebase,vscode,postman,figma&theme=dark" alt="Tools" />
 
-Git, GitHub, Firebase, VS Code, Jupyter Notebook, Google AppSheet, Postman, Pandas, NumPy, REST APIs, Figma
-
 **🧠 Machine Learning & AI**
-
-Convolutional Neural Networks (CNN), XGBoost, K-Nearest Neighbors (KNN), Data Mining, Image Classification, Data Preprocessing
 
 **🌐 Networking & Systems**
 
 <img src="https://skillicons.dev/icons?i=linux,debian&theme=dark" alt="Linux, Debian" />
-
-Cisco Routing & Switching, TCP/IP, VLAN Configuration, Network Troubleshooting, Linux (Debian), VirtualBox
 
 ## 📊 GitHub Activity
 
