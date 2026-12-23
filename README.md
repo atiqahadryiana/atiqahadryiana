@@ -7,7 +7,7 @@
 <em>Code, coffee, repeat ☕💻</em><br/>
 Turning ideas into working projects, one line of code at a time.
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/GUILD-UTHM-7E22CE?style=for-the-badge" alt="University: UTHM" />
 <img src="https://img.shields.io/badge/CLASS-SOFTWARE%20DEV-DB2777?style=for-the-badge" alt="Focus: Software Development" />
