@@ -72,11 +72,13 @@ Turning ideas into working projects, one line of code at a time.
 <div align="center">
 
 <a href="https://linkedin.com/in/sitinuratiqahadryiana"><img src="https://img.shields.io/badge/LinkedIn-CONNECT-DB2777?style=for-the-badge" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Portfolio-LOADING...-7E22CE?style=for-the-badge" alt="Portfolio in development" />
+<a href="https://atiqahadryiana-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-VISIT-7E22CE?style=for-the-badge" alt="Portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:DB2777,100:F5D0FE&height=120&section=footer" width="100%" alt="" />
 
 <strong>💜 GAME SAVED. Still learning, still building.</strong><br/>
 <em>Thanks for visiting my little corner of GitHub! 🌷</em>
+
+</div>
 
 </div>
