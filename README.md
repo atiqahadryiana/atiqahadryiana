@@ -35,7 +35,7 @@ Turning ideas into working projects, one line of code at a time.
 
 **🛡️ Frameworks**
 
-<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,dotnet,tensorflow,sklearn&theme=dark" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,express,dotnet&theme=dark" alt="Frameworks" />
 
 **💎 Databases**
 
