@@ -47,6 +47,8 @@ Turning ideas into working projects, one line of code at a time.
 
 **🧠 Machine Learning & AI**
 
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="TensorFlow, scikit-learn" />
+
 **🌐 Networking & Systems**
 
 <img src="https://skillicons.dev/icons?i=linux,debian&theme=dark" alt="Linux, Debian" />
