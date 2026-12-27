@@ -91,7 +91,9 @@ Turning ideas into working projects, one line of code at a time.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=atiqahadryiana&show_icons=true&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3&icon_color=F472B6" width="35%" alt="GitHub stats" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atiqahadryiana&layout=compact&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3" width="26%" alt="Top languages" /><img src="https://streak-stats.demolab.com?user=atiqahadryiana&hide_border=true&background=1E1033&ring=E879F9&fire=F472B6&currStreakLabel=E9A8FF&sideLabels=FCE7F3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C084FC" width="37%" alt="Contribution streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=atiqahadryiana&show_icons=true&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3&icon_color=F472B6" width="35%" alt="GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=atiqahadryiana&layout=compact&hide_border=true&bg_color=1E1033&title_color=E9A8FF&text_color=FCE7F3" width="26%" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=atiqahadryiana&hide_border=true&background=1E1033&ring=E879F9&fire=F472B6&currStreakLabel=E9A8FF&sideLabels=FCE7F3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C084FC" width="37%" alt="Contribution streak" />
 
 </div>
 
@@ -100,11 +102,13 @@ Turning ideas into working projects, one line of code at a time.
 <div align="center">
 
 <a href="https://linkedin.com/in/sitinuratiqahadryiana"><img src="https://img.shields.io/badge/LinkedIn-CONNECT-DB2777?style=for-the-badge" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Portfolio-LOADING...-7E22CE?style=for-the-badge" alt="Portfolio in development" />
+<a href="https://atiqahadryiana-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-VISIT-7E22CE?style=for-the-badge" alt="Portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:DB2777,100:F5D0FE&height=120&section=footer" width="100%" alt="" />
 
 <strong>💜 GAME SAVED. Still learning, still building.</strong><br/>
 <em>Thanks for visiting my little corner of GitHub! 🌷</em>
+
+</div>
 
 </div>
